@@ -9,8 +9,8 @@ I'm currently developing my skills in HTML, CSS, JavaScript, Python and Java.
 - HTML5 
 - CSS3 
 - JavaScript 
-## ✨ Featured Projects 
-- 🌺 Animated Flower Bouquet Website – A creative animated website featuring a flying butterfly and blooming flowers. View Project
+## 🌐 Live Website
+Check out my portfolio website by clicking on this link: https://feroja08.github.io/my-portfolio/
 
 More projects coming soon!
 ## 📬 Connect With Me
