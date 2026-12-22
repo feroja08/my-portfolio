@@ -12,7 +12,6 @@ I'm currently developing my skills in HTML, CSS, JavaScript, Python and Java.
 ## 🌐 Live Website
 Check out my portfolio website by clicking on this link: https://feroja08.github.io/my-portfolio/
 
-More projects coming soon!
 ## 📬 Connect With Me
 - GitHub: Feroja Khatun | feroja08
 
